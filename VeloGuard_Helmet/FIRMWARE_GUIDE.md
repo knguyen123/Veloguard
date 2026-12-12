@@ -1,4 +1,4 @@
-# VeloGuard helmet firmware 1.0.0
+# VeloGuard helmet firmware 1.0.3
 
 Arduino IDE 2.x, board "Arduino Nano ESP32", Tools > Pin Numbering > "By GPIO number (legacy)". Builds with no warnings on the esp32 board package 3.3.12 (Espressif, as specified) and on 2.0.17 (the older package). The build stops with a clear message if pin numbering is left on the default.
 
