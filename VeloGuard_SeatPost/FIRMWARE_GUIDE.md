@@ -1,4 +1,4 @@
-# VeloGuard seat-post firmware 1.2.0
+# VeloGuard seat-post firmware 1.2.2
 
 Arduino IDE 2.x, board "Arduino Nano ESP32", Tools > Pin Numbering > "By GPIO number (legacy)". Builds with no warnings on the esp32 board package 3.3.12 and on 2.0.17. The build stops with a clear message if pin numbering is left on the default.
 

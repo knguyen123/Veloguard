@@ -43,7 +43,7 @@
 
 namespace cfg {
 
-constexpr char FW_VERSION[] = "1.2.0";
+constexpr char FW_VERSION[] = "1.2.2";
 
 // ---- Logging (log.cpp) ------------------------------------------------------
 constexpr uint8_t  LOG_LEVEL        = 2;    // 0 error, 1 warning, 2 info, 3 debug
